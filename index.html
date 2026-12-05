@@ -28,7 +28,7 @@ async function getUrl(){
 getUrl().then((u) => {
   const go = document.getElementById('go');
   if (!u) { document.getElementById('s').textContent = 'Сайт тимчасово недоступний — бронюй через бота 👇'; return; }
-  go.href = u + location.search; go.style.display = 'inline-block';
-  location.replace(u + location.search);
+  go.href = u + location.search + location.hash; go.style.display = 'inline-block';
+  location.replace(u + location.search + location.hash);
 });
 </script></body></html>
