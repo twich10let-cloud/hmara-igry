@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Хмара.Ігри — топ-ПК без свого топ-ПК</title>
+<meta name="description" content="Хмарний геймінг: грай у Rust і CS2 на RTX 2060 Super зі слабкого ноутбука. 50 ⭐ Telegram за годину.">
+<meta property="og:title" content="Хмара.Ігри — топ-ПК без свого топ-ПК"><meta property="og:image" content="avatar.png">
+<link rel="icon" href="avatar.png">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f2eee3;font-family:"Arial Black",Arial,sans-serif;color:#111}
+.b{border:4px solid #111;box-shadow:10px 10px 0 #111;background:#d4ff00;padding:32px 28px;max-width:420px;text-align:center}
+h1{margin:0 0 8px;font-size:40px;letter-spacing:-1px}p{font-family:monospace;font-size:15px;margin:10px 0}
+a{display:inline-block;margin-top:14px;padding:12px 18px;background:#111;color:#d4ff00;text-decoration:none;border:3px solid #111}
+a.tg{background:#ff2e00;color:#fff}.dot{animation:d 1s infinite}@keyframes d{50%{opacity:.2}}
+</style></head><body><div class="b">
+<h1>ХМАРА.ІГРИ</h1><p>Топ-ПК без свого топ-ПК</p>
+<p id="s">Відкриваю сайт<span class="dot">...</span></p>
+<a id="go" href="https://t.me/cloudpc_ua_bot" style="display:none">Відкрити сайт →</a><br>
+<a class="tg" href="https://t.me/cloudpc_ua_bot">Бот у Telegram</a>
+</div>
+<script>
+// Постійна адреса: беремо актуальну адресу сайту (вона змінюється після перезапуску ПК) і переходимо
+const ok = (u) => /^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/?$/.test(u);
+async function getUrl(){
+  try { const r = await fetch('https://api.github.com/repos/twich10let-cloud/hmara-igry/contents/url.txt', {cache:'no-store'});
+        if (r.ok) { const u = atob((await r.json()).content.replace(/\n/g,'')).trim(); if (ok(u)) return u; } } catch(e){}
+  try { const u = (await (await fetch('url.txt?t=' + Date.now(), {cache:'no-store'})).text()).trim(); if (ok(u)) return u; } catch(e){}
+  return null;
+}
+getUrl().then((u) => {
+  const go = document.getElementById('go');
+  if (!u) { document.getElementById('s').textContent = 'Сайт тимчасово недоступний — бронюй через бота 👇'; return; }
+  go.href = u + location.search; go.style.display = 'inline-block';
+  location.replace(u + location.search);
+});
+</script></body></html>
