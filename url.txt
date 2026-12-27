@@ -1,1 +1,1 @@
-https://watt-cabinets-dive-intl.trycloudflare.com
+https://api.trycloudflare.com
