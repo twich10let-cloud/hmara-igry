@@ -1,1 +1,1 @@
-https://waves-kinda-denver-sugar.trycloudflare.com
+https://api.trycloudflare.com
