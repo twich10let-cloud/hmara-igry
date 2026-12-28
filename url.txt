@@ -1,1 +1,1 @@
-https://reload-awesome-controlled-fridge.trycloudflare.com
+https://api.trycloudflare.com
