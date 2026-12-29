@@ -1,1 +1,1 @@
-https://fonts-kinda-therefore-counting.trycloudflare.com
+https://api.trycloudflare.com
