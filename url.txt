@@ -1,1 +1,1 @@
-https://protocol-rabbit-programmer-alone.trycloudflare.com
+https://api.trycloudflare.com
