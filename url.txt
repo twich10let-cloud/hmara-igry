@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://rescue-doing-ecommerce-shorter.trycloudflare.com
