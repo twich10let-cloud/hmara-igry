@@ -1,1 +1,1 @@
-https://approximately-mini-acknowledge-commerce.trycloudflare.com
+https://api.trycloudflare.com
