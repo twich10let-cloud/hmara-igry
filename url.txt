@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://continental-advance-documentation-schools.trycloudflare.com
